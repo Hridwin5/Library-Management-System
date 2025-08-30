@@ -1,0 +1,9 @@
+.book-card{display:flex; gap:14px; align-items:stretch}
+.book-card .cover{width:92px; min-width:92px; height:132px; border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+.book-card .cover img{width:100%; height:100%; object-fit:cover}
+.book-card .meta{display:flex; flex-direction:column; gap:6px; flex:1}
+.book-card h3{margin:0; font-size:18px; line-height:1.25}
+.book-card .author{margin:0; color:var(--muted)}
+.book-card .row{display:flex; justify-content:space-between; align-items:center}
+.book-card .year{color:#57606a; font-weight:600}
+.book-card .actions{display:flex; gap:8px; margin-top:auto}

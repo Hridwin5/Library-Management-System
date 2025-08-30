@@ -1,0 +1,8 @@
+.nav-wrap{position:sticky; top:0; z-index:40; backdrop-filter:saturate(180%) blur(8px); background:rgba(255,255,255,.75); border-bottom:1px solid #ecefff}
+.nav{display:flex; align-items:center; justify-content:space-between; padding:10px 24px}
+.brand{display:flex; align-items:center; gap:10px; font-weight:800; font-size:18px}
+.logo{font-size:20px}
+.title .accent{color:var(--primary)}
+.links{display:flex; gap:16px}
+.links a{padding:8px 10px; border-radius:10px; font-weight:600; color:#384050}
+.links a.active{background: #eef0ff; color:#2f3690}
